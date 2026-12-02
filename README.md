@@ -1,6 +1,6 @@
 # Trabalho final — Árvore Rubro-Negra em C
 
-Implementação em C11, usando somente a biblioteca padrão. Os nomes próprios das funções e variáveis estão em português, sem acentos para facilitar a compilação (exceto o ponto de entrada obrigatório `main` e funções da biblioteca padrão).
+Implementação em C, usando somente a biblioteca padrão. Os nomes próprios das funções e variáveis estão em português, sem acentos para facilitar a compilação (exceto o ponto de entrada obrigatório `main` e funções da biblioteca padrão).
 
 ## Compilar e executar (Linux)
 
